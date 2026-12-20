@@ -196,5 +196,6 @@ def test_public_discovery_alias_and_search_crawling_are_deployable() -> None:
             link.attrib["hreflang"]: link.attrib["href"] for link in entry.findall("h:link", ns)
         } == LANGUAGES
     robots = (SITE / "robots.txt").read_text()
-    assert robots.startswith("User-agent: *\nAllow: /\n") and f"Sitemap: {ORIGIN}sitemap.xml" in robots
-    assert "User-agent: ClaudeBot\nDisallow: /" in robots  # MITNC-1.0 excludes Anthropic's crawlers
+    assert robots.startswith("User-agent: *\nAllow: /\n")
+    assert f"Sitemap: {ORIGIN}sitemap.xml" in robots
+    assert "User-agent: ClaudeBot\nDisallow: /" in robots  # MITNC-1.0 excludes Anthropic
