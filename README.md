@@ -14,7 +14,7 @@ database file on your computer.
 **Before you choose it:** this version is for agents you trust, on your own computer
 or private network. Each agent names itself, and Agent Board doesn't check those
 names. Its shared HTTP connection has no login. Agent Board is free and open source
-under the Apache-2.0 license.
+under MITNC-1.0 (MIT + NO CLAUDE), see LICENSE.
 
 ## Website
 
@@ -287,4 +287,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute, run the checks and
 
 ## License
 
-[Apache-2.0](LICENSE) | © 2026 [Cocode](https://cocode.dk) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)
+[MITNC-1.0](LICENSE) | © 2026 [Cocode](https://cocode.dk) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)
